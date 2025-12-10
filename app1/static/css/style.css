@@ -1,0 +1,68 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.all{
+    max-width: 1150px;
+    margin: auto;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.navigation{
+    background-color: rgb(171, 212, 151);
+    padding: 10px 0px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.navigation ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+.navigation ul li{
+    list-style: none;
+}
+
+.navigation ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: x-large;
+    font-style: italic;
+    padding: 0px 20px;
+}
+
+.navigation ul li a:hover{
+    color: rgb(93, 214, 154);
+    font-size: large;
+}
+
+.selecc{
+    background: rgb(120, 149, 212);
+    padding: 5px 0px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.selecc a{
+    color: white;
+}
+
+.selecc a:hover{
+    color: rgb(212, 153, 214);
+    font-size:x-large ;
+}
+
+.textinp{
+    background: rgb(154, 176, 218);
+    margin: 10px;
+    text-align: center;
+}
+
+.btn{
+    background: rgb(201, 142, 219);
+    padding: 10px 15px;
+    font-size: x-large;
+}
